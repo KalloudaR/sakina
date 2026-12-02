@@ -1,4 +1,4 @@
-# Glass TV
+# Sakina · سكينة
 
 A simple home screen for Fire TV and Android TV, in English and Arabic.
 
@@ -7,8 +7,9 @@ A simple home screen for Fire TV and Android TV, in English and Arabic.
 - Prayer times, the adhan at each prayer, and a short reminder 10 minutes before
 - No apps on the screen until you add the ones you want
 - Everything fades after 15 seconds, leaving the picture and the time left to the next prayer
+- Stays on screen: the Fire TV screensaver does not take over (can be turned off in Settings)
 
-Android 7.1 (Fire OS 6) or newer. [Download GlassTV.apk](https://github.com/KalloudaR/glass-tv/releases/latest/download/GlassTV.apk)
+Android 7.1 (Fire OS 6) or newer. [Download Sakina.apk](https://github.com/KalloudaR/sakina/releases/latest/download/Sakina.apk) · Downloader code **5206078**
 
 ## What it connects to
 
