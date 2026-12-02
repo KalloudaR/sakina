@@ -1,0 +1,25 @@
+# Glass TV
+
+A simple home screen for Fire TV and Android TV, in English and Arabic.
+
+- Clock, Gregorian and Hijri date
+- Local weather and 7-day forecast, found automatically from the internet (or enter a city or ZIP code)
+- Prayer times, the adhan at each prayer, and a short reminder 10 minutes before
+- No apps on the screen until you add the ones you want
+- Everything fades after 15 seconds, leaving the picture and the time left to the next prayer
+
+Android 7.1 (Fire OS 6) or newer. [Download GlassTV.apk](https://github.com/KalloudaR/glass-tv/releases/latest/download/GlassTV.apk)
+
+## What it connects to
+
+To find your approximate location it asks ipwho.is, geojs.io and ipapi.co, which see your IP address. Weather and
+city search come from open-meteo.com. Nothing else is sent, and there are no accounts, ads or tracking.
+On the Fire TV, the Amazon home screen keeps the Home button.
+
+## Credits
+
+- Background: "Mosque of the Prophet Muhammad at night" by Wajahat Mahmood, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), cropped, from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mosque_of_the_Prophet_Muhammad_at_night.jpg)
+- Adhan: "Beautiful adhan" by Adam-synagda, CC0, from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beautiful_adhan.ogg)
+- Amiri Quran font, SIL Open Font License 1.1
+- Weather data by [Open-Meteo.com](https://open-meteo.com/), CC BY 4.0
+- Inspired by glass-tv-home and CleanYourTV (MIT, Copyright (c) 2026 Gathin); the daily verse list comes from that project. Its license is in THIRD-PARTY-LICENSE.txt
