@@ -20,7 +20,7 @@ On the Fire TV, the Amazon home screen keeps the Home button.
 ## Credits
 
 - Background: "Mosque of the Prophet Muhammad at night" by Wajahat Mahmood, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), cropped, from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mosque_of_the_Prophet_Muhammad_at_night.jpg)
-- Adhan: "Beautiful adhan" by Adam-synagda, CC0, from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beautiful_adhan.ogg)
+- Adhan recording shared by KalloudaR
 - Amiri Quran font, SIL Open Font License 1.1
 - Weather data by [Open-Meteo.com](https://open-meteo.com/), CC BY 4.0
 - Inspired by glass-tv-home and CleanYourTV (MIT, Copyright (c) 2026 Gathin); the daily verse list comes from that project. Its license is in THIRD-PARTY-LICENSE.txt
