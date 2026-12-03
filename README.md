@@ -7,6 +7,7 @@ A simple home screen for Fire TV and Android TV, in English and Arabic.
 - Prayer times, the adhan at each prayer, and a short reminder 10 minutes before
 - No apps on the screen until you add the ones you want
 - Everything fades after 15 seconds, leaving the picture and the time left to the next prayer
+- The idle screen also shows the weather and, if you turn them on, stocks, crypto and news headlines
 - Stays on screen: the Fire TV screensaver does not take over (can be turned off in Settings)
 
 Android 7.1 (Fire OS 6) or newer. [Download Sakina.apk](https://github.com/KalloudaR/sakina/releases/latest/download/Sakina.apk) · Downloader code **5206078**
@@ -14,7 +15,9 @@ Android 7.1 (Fire OS 6) or newer. [Download Sakina.apk](https://github.com/Kallo
 ## What it connects to
 
 To find your approximate location it asks ipwho.is, geojs.io and ipapi.co, which see your IP address. Weather and
-city search come from open-meteo.com. Nothing else is sent, and there are no accounts, ads or tracking.
+city search come from open-meteo.com. Stocks (Yahoo Finance, or CNBC), crypto (CoinGecko, or Coinbase) and news (BBC,
+Al Jazeera or NPR) are off until you turn them on in Settings; nothing is asked of those services before that.
+Nothing else is sent, and there are no accounts, ads or tracking.
 On the Fire TV, the Amazon home screen keeps the Home button.
 
 ## Credits
