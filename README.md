@@ -17,6 +17,7 @@ Android 7.1 (Fire OS 6) or newer. [Download Sakina.apk](https://github.com/Kallo
 To find your approximate location it asks ipwho.is, geojs.io and ipapi.co, which see your IP address. Weather and
 city search come from open-meteo.com. Stocks (Yahoo Finance, or CNBC), crypto (CoinGecko, or Coinbase) and news (BBC,
 Al Jazeera or NPR) are off until you turn them on in Settings; nothing is asked of those services before that.
+Every 6 hours or so it asks GitHub (api.github.com) whether a newer Sakina is out, and asks you before installing it.
 Nothing else is sent, and there are no accounts, ads or tracking.
 On the Fire TV, the Amazon home screen keeps the Home button.
 
